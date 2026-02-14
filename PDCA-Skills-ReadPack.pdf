@@ -1,0 +1,347 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 1923 >>
+stream
+BT
+/F1 10.5 Tf
+42 808 Td
+13.5 TL
+() Tj
+T*
+(PDCA SKILLS READ PACK) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(File: skills/pdca-github/SKILL.md) Tj
+T*
+(---------------------------------) Tj
+T*
+() Tj
+T*
+(---) Tj
+T*
+(name: pdca-github) Tj
+T*
+(description: Run PDCA \(Plan-Do-Check-Act\) delivery on GitHub with explicit release gates, branch) Tj
+T*
+(discipline, and auditable artifacts. Use when a user asks to execute implementation work with) Tj
+T*
+(planner/executor separation, create working.md-driven iteration, prepare issue/PR templates, enforce) Tj
+T*
+(merge-or-reloop decisions, or package a reusable OpenClaw workflow for repositories.) Tj
+T*
+(---) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(PDCA GITHUB) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(Overview) Tj
+T*
+(--------) Tj
+T*
+() Tj
+T*
+(Use this skill to execute software work in a strict PDCA loop on GitHub: Plan -> Do -> Check -> Act.) Tj
+T*
+(Keep outputs auditable, concise, and reusable across repos.) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(Workflow) Tj
+T*
+(--------) Tj
+T*
+() Tj
+T*
+(1. Plan) Tj
+T*
+(   - Create `working.md` with: objective, scope, acceptance criteria, risks, out-of-scope, and) Tj
+T*
+(evidence needed.) Tj
+T*
+(   - Define branch name and expected deliverables before coding.) Tj
+T*
+() Tj
+T*
+(2. Do) Tj
+T*
+(   - Implement only what is inside plan scope.) Tj
+T*
+(   - Commit in small, meaningful chunks.) Tj
+T*
+(   - Keep a running evidence log in `working.md`.) Tj
+T*
+() Tj
+T*
+(3. Check) Tj
+T*
+(   - Validate acceptance criteria one-by-one with explicit pass/fail notes.) Tj
+T*
+(   - Run tests/lint/build/security checks relevant to the repo.) Tj
+T*
+(   - If evidence is incomplete, mark as failed.) Tj
+T*
+() Tj
+T*
+(4. Act) Tj
+T*
+(   - Binary gate:) Tj
+T*
+(     - goal met + evidence complete -> merge-ready) Tj
+T*
+(     - any gap -> mandatory re-PDCA \(update plan and continue loop\)) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(GitHub Execution Rules) Tj
+T*
+(----------------------) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+4 0 obj
+<< /Length 1634 >>
+stream
+BT
+/F1 10.5 Tf
+42 808 Td
+13.5 TL
+(- Use branch naming: `pdca/<topic>`.) Tj
+T*
+(- Use issue title prefix: `[PDCA]`.) Tj
+T*
+(- Use PR title prefix: `[PDCA][ACT]`.) Tj
+T*
+(- Require PR body sections: Plan, Do, Check, Act Decision, Risks, Rollback.) Tj
+T*
+(- Never claim success without evidence in Check.) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(Files to Generate) Tj
+T*
+(-----------------) Tj
+T*
+() Tj
+T*
+(Use `scripts/init_pdca_workspace.sh` to scaffold:) Tj
+T*
+(- `working.md`) Tj
+T*
+(- `.github/ISSUE_TEMPLATE/pdca-task.md`) Tj
+T*
+(- `.github/pull_request_template.md`) Tj
+T*
+() Tj
+T*
+(Use `references/pdca-checklist.md` as the standard evaluation checklist.) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(Output Contract) Tj
+T*
+(---------------) Tj
+T*
+() Tj
+T*
+(When reporting progress, always output:) Tj
+T*
+(1. Current PDCA phase) Tj
+T*
+(2. Completed evidence) Tj
+T*
+(3. Open gaps) Tj
+T*
+(4. Next action) Tj
+T*
+() Tj
+T*
+(Keep wording executive-clear and technical.) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(---) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(File: skills/pdca-github/references/pdca-checklist.md) Tj
+T*
+(-----------------------------------------------------) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(PDCA CHECKLIST \(GITHUB DELIVERY\)) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(Plan Gate) Tj
+T*
+(---------) Tj
+T*
+(- Problem statement is clear and testable.) Tj
+T*
+(- Scope and out-of-scope are explicit.) Tj
+T*
+(- Acceptance criteria are measurable.) Tj
+T*
+(- Risks and assumptions are documented.) Tj
+T*
+(- Evidence requirements are defined before coding.) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(Do Gate) Tj
+T*
+(-------) Tj
+T*
+(- Work stays within scope.) Tj
+T*
+(- Commits are atomic and meaningful.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 962 >>
+stream
+BT
+/F1 10.5 Tf
+42 808 Td
+13.5 TL
+(- Branch follows `pdca/<topic>`.) Tj
+T*
+(- `working.md` is updated continuously.) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(Check Gate) Tj
+T*
+(----------) Tj
+T*
+(- Functional checks pass.) Tj
+T*
+(- Non-functional checks pass where relevant \(performance/reliability\).) Tj
+T*
+(- Security/policy checks are executed and logged.) Tj
+T*
+(- Every acceptance criterion has evidence.) Tj
+T*
+(- Any failed/incomplete item is explicit.) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(Act Gate \(Binary\)) Tj
+T*
+(-----------------) Tj
+T*
+(- Merge only if all criteria pass and evidence is complete.) Tj
+T*
+(- If any gap exists, block merge and open re-PDCA loop.) Tj
+T*
+(- Record final decision and rationale in PR.) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(Reporting Format) Tj
+T*
+(----------------) Tj
+T*
+(- Phase: Plan / Do / Check / Act) Tj
+T*
+(- Done: evidence completed) Tj
+T*
+(- Gaps: remaining blockers) Tj
+T*
+(- Next: immediate next step) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(---) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Pages /Kids [ 3 0 R 5 0 R 7 0 R ] /Count 3 >>
+endobj
+9 0 obj
+<< /Type /Catalog /Pages 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000002054 00000 n 
+0000002180 00000 n 
+0000003866 00000 n 
+0000003992 00000 n 
+0000005005 00000 n 
+0000005131 00000 n 
+0000005202 00000 n 
+trailer
+<< /Size 10 /Root 9 0 R >>
+startxref
+5251
+%%EOF
